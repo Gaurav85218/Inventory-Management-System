@@ -38,9 +38,77 @@ A robust, enterprise-ready CRUD application designed for real-time inventory tra
 
 ## 📂 Project Structure
 
-```text
+
 Inventory-Project/
 ├── backend/               # Spring Boot Application (Java 26)
 ├── frontend/              # React Application (JavaScript)
 ├── screenshot.png         # Project UI Preview Image
 └── README.md              # Project Documentation
+
+Inventory-Project/
+│
+├── backend/
+│ ├── controller/
+│ ├── service/
+│ ├── repository/
+│ ├── model/
+│ └── application.properties
+│
+├── frontend/
+│ ├── src/
+│ ├── public/
+│ └── package.json
+│
+└── README.md
+
+
+
+## ⚙️ Setup Instructions
+
+### 🔹 Backend Setup
+
+1. Navigate to backend folder:
+bash
+cd backend/web
+
+Configure PostgreSQL in application.properties:
+spring.datasource.url=jdbc:postgresql://localhost:5432/your_db
+spring.datasource.username=your_username
+spring.datasource.password=your_password
+spring.jpa.hibernate.ddl-auto=update
+
+
+Run the application:
+mvn spring-boot:run
+
+🔹 Frontend Setup
+Navigate to frontend folder:
+cd frontend/product-frontend
+Install dependencies:
+npm install
+Start frontend:
+npm start
+
+
+🔗 API Endpoints
+Method	Endpoint	Description
+GET	/products	Get all products
+GET	/products/{id}	Get product by ID
+POST	/products	Add new product
+PUT	/products	Update product
+DELETE	/products/{id}	Delete product
+📸 Screenshot
+
+📌 Future Improvements
+🔐 Authentication & Authorization
+📊 Dashboard & analytics
+🧾 Export reports (PDF/Excel)
+🌍 Deployment (AWS / Vercel / Render)
+🙋‍♂️ Author
+
+Gaurav Kumar
+
+GitHub: https://github.com/Gaurav85218
+Email: kumargaurav8521899767@gmail.com
+
+
