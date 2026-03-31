@@ -1,0 +1,9 @@
+# Java build files
+backend/web/target/
+backend/web/.idea/
+backend/web/*.class
+
+# React dependencies
+frontend/product-frontend/node_modules/
+frontend/product-frontend/build/
+.DS_Store
